@@ -61,7 +61,7 @@ info = probe(tmp)
 v = next(s for s in info["streams"] if s["codec_type"] == "video")
 a = [s for s in info["streams"] if s["codec_type"] == "audio"]
 pct = int(prof.get("resolution_pct", 100))
-W, H = 1080 * pct // 100, 1920 * pct // 100
+W, H = 720 * pct // 100, 1280 * pct // 100  # ADAPTED 2026-12-10: 720p per Boka's rule (was 1080, 1920)
 checks = {
     f"width_{W}": v["width"] == W,
     f"height_{H}": v["height"] == H,

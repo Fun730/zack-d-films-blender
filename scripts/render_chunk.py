@@ -27,7 +27,7 @@ runpy.run_path(os.path.join(ROOT, "projects", project, "build.py"))["build"](pro
 
 scene = bpy.context.scene
 scene.render.fps = fps
-scene.render.resolution_x, scene.render.resolution_y = 1080, 1920
+scene.render.resolution_x, scene.render.resolution_y = 720, 1280  # 720p per Boka rule
 scene.render.resolution_percentage = int(prof.get("resolution_pct", 100))
 for s in bpy.data.scenes:  # caption scene must match the main render size
     s.render.resolution_percentage = scene.render.resolution_percentage
